@@ -10,7 +10,8 @@ Description: Infers chromosome arm-level somatic copy number aberrations
     differential expression analysis, pathway enrichment and identification
     of genes and genomic regions associated with inferred SCNAs.
     SpatialCopyInference enables the study of tumour evolution and early
-    cancer development in situ.
+    cancer development in situ. For more details see Honig et al. (2026)
+    <doi:10.64898/2026.10.23.761433>.
 Config/roxygen2/version: 8.1.1
 Encoding: UTF-8
 Roxygen: list(markdown = TRUE)
